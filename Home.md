@@ -1,4 +1,4 @@
-Welcome to the fourd.cpp wiki!
+## Welcome to the fourd.cpp wiki!
 
 Here you'll find information pertaining to fourd.cpp usage and development. 
 Whether you're looking to implement your own graph, or want to extend the graph, this is the right place for you!
