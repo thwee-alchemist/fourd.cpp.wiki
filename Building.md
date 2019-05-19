@@ -1,4 +1,4 @@
-# Installation
+# Building
 Follow the steps below to build fourd.cpp:
 
 1. git clone https://github.com/emscripten-core/emsdk.git
@@ -20,5 +20,7 @@ Follow the steps below to build fourd.cpp:
 1. Run make-3.81.exe (This should work with any other version, it's just the one I used)
 1. Add the Gnu32Win bin folder to your path. 
 1. emmake make from_scratch
+
+The necessary files will be in the build folder.
 
 May 19, 2019
