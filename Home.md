@@ -1,3 +1,5 @@
 Welcome to the fourd.cpp wiki!
 
-[Installation](Installation)
+[Usage](Usage)
+[Building](Building)
+
